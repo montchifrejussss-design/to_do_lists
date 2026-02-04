@@ -1,0 +1,55 @@
+body{
+    justify-items: center;
+    background: rgb(236, 204, 182);
+}
+#grandtitre{
+    padding: 0% 16%;
+}
+.elementdiv{
+    background: #ecd699;
+    border: 1px solid rgb(118, 114, 114);
+    box-shadow: 5px 5px 15px rgba(0, 0, 0.3);
+    padding: 8% 10%;
+    width: 100%;
+}
+.special{
+    background: #f5e6c1;
+    border: none
+}
+.special::placeholder{
+    font-family: 'Times New Roman', Times, serif;
+    box-shadow: 25px 5px 15px rgb(0, 0, 0);
+}
+#originalbtn{
+    background: #0bda0e;
+    color: white;
+    border: none;
+    box-shadow: 5px 5px 25px rgb(9, 12, 228);
+}
+#prisedemsg{
+    list-style: none;
+    background: #f5e6c1;
+    border: none;
+    box-shadow: 10px 5px 15px rgb(0, 0, 0);
+    width: 99%;
+    padding: 10px
+    margin: 4% 0%;
+}
+#prisedemsg li{
+    display: flex;
+    border-bottom: 2px solid #050bb0;
+    justify-content: space-between;
+    gap: 34px;
+}
+#alignpb{
+    display: flex;
+    gap: 92%;
+}
+.btn2{
+    background: #b01905;
+    color: #ffffff;
+    height: 1%;
+    margin-left: 1%;
+    margin-top: 5%;
+    padding-bottom: 0%;
+}
